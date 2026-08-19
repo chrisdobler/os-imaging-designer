@@ -1,3 +1,5 @@
+
+
 # packer-scripts
 
 A set of packer scripts with generalized configuration logic for deploying various appliance servers onto VMware vSphere hypervisor platform.
@@ -30,7 +32,7 @@ docker build -t test/osimager .
 
 <!-- docker run -dit --name osimager -P -v /Users/chris/Projects/machines/packer-scripts:/usr/src/app test/osimager -->
 
-docker run --name osImager -P -v /Users/chris/Projects/machines/packer-scripts:/data --rm test/osimager ls /data
+docker run --name osImager -P -v /Users/chris/Projects/machines:/data --rm test/osimager ls /data
 
 ## How to create the scripting library for your configuration collection
 
